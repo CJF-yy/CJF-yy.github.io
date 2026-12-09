@@ -1,0 +1,313 @@
+# --------------------------------------
+# Hexo Butterfly Theme Configuration (CJF 定制版)
+# 以主题默认配置为基础，按"全屏 banner + 透明导航 + 衬线体大标题"风格精简
+# 详细字段见 themes/butterfly/_config.yml
+# --------------------------------------
+
+# --------------------------------------
+# Navigation Settings
+# --------------------------------------
+nav:
+  logo:
+  display_title: true
+  display_post_title: true
+  fixed: true           # 导航栏吸顶（图二效果）
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  关于: /about/ || fas fa-user
+
+# Social media links
+social:
+  fab fa-github: https://github.com/CJF-yy || Github || '#24292e'
+  fas fa-envelope: mailto:your-email@example.com || Email || '#4a7dbe'
+
+# --------------------------------------
+# Image Settings
+# --------------------------------------
+favicon: /img/favicon.png
+
+avatar:
+  img: /img/avatar.png
+  effect: false
+
+disable_top_img: false
+
+# 全站默认 banner（没单独设置的页面用它）
+default_top_img: /img/bg.jpg
+
+# 首页 banner —— 图二那种全屏大图
+index_img: /img/bg.jpg
+
+archive_img: /img/bg.jpg
+tag_img: /img/bg.jpg
+category_img: /img/bg.jpg
+
+footer_img: false
+
+# 站点背景（白色即可，banner 外不需要额外背景）
+background: '#ffffff'
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+
+error_img:
+  flink: /img/friend_404.gif
+  post_page: /img/404.jpg
+
+error_404:
+  enable: true
+  subtitle: '页面走丢了'
+  background: /img/bg.jpg
+
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: false
+    label: true
+  post:
+    position: left
+    date_type: both
+    date_format: date
+    categories: true
+    tags: true
+    label: true
+
+# --------------------------------------
+# Index page settings
+# --------------------------------------
+# 首页大标题居中位置（默认就是中间，留空即可）
+index_site_info_top:
+index_top_img_height:
+
+# 首页副标题 —— 简单显示一行字，不用打字机效果（图二没打字机）
+subtitle:
+  enable: true
+  effect: false
+  source: false
+  sub:
+    - 'Hello ~ 欢迎来到我的博客'
+
+# 文章列表布局：1 左封面右信息
+index_layout: 1
+
+index_post_content:
+  method: 3
+  length: 500
+
+# --------------------------------------
+# Post Settings
+# --------------------------------------
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+  style_simple: false
+  scroll_percent: true
+
+post_copyright:
+  enable: true
+  decode: false
+  author_href: https://github.com/CJF-yy
+  license: CC BY-NC-SA 4.0
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+reward:
+  enable: false
+  text:
+  QR_code:
+
+post_edit:
+  enable: false
+  url:
+
+related_post:
+  enable: true
+  limit: 6
+  date_type: created
+
+post_pagination: 1
+
+noticeOutdate:
+  enable: false
+
+# --------------------------------------
+# Footer Settings
+# --------------------------------------
+footer:
+  nav:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: true
+    version: true
+  custom_text: 'Powered by Hexo & Butterfly'
+
+# --------------------------------------
+# Aside Settings
+# --------------------------------------
+# 保留侧边栏，图二首页没显示是因为没有文章导致的；有文章后会出现
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  display:
+    archive: true
+    tag: true
+    category: true
+  card_author:
+    enable: true
+    description: '一个喜欢折腾的 CTF 选手'
+    button:
+      enable: true
+      icon: fab fa-github
+      text: Follow Me
+      link: https://github.com/CJF-yy
+  card_announcement:
+    enable: true
+    content: '欢迎访问我的博客 ~'
+  card_recent_post:
+    enable: true
+    limit: 5
+    sort: date
+  card_newest_comments:
+    enable: false
+  card_categories:
+    enable: true
+    limit: 8
+    expand: none
+  card_tags:
+    enable: true
+    limit: 40
+    color: false
+    orderby: random
+  card_archives:
+    enable: true
+    type: monthly
+    format: MMMM YYYY
+    order: -1
+    limit: 8
+  card_post_series:
+    enable: true
+    series_title: false
+    orderBy: 'date'
+    order: -1
+  card_webinfo:
+    enable: true
+    post_count: true
+    last_push_date: true
+    runtime_date: 2026-12-10
+
+# --------------------------------------
+# Bottom right button / 暗黑模式
+# --------------------------------------
+# 图二没有暗黑模式按钮，关掉
+darkmode:
+  enable: false
+  button: false
+  autoChangeMode: false
+
+readmode: true
+rightside_scroll_percent: false
+
+# --------------------------------------
+# Global Settings
+# --------------------------------------
+anchor:
+  auto_update: false
+  click_to_scroll: false
+
+photofigcaption: false
+
+copy:
+  enable: true
+  copyright:
+    enable: false
+    limit_count: 150
+
+wordcount:
+  enable: true
+  post_wordcount: true
+  min2read: true
+  total_wordcount: true
+
+busuanzi:
+  site_uv: true
+  site_pv: true
+  page_pv: true
+
+# --------------------------------------
+# Beautify / Effect
+# --------------------------------------
+# 顶部/底部遮罩 —— 让导航栏在 banner 上有自然的渐变过渡（图二效果）
+mask:
+  header: true
+  footer: true
+
+rounded_corners_ui: true
+text_align_justify: false
+preloader: false
+enter_transitions: true
+
+# 默认显示浅色模式
+display_mode: light
+
+beautify:
+  enable: false
+
+# --------------------------------------
+# 字体设置 —— 把站点大标题改成衬线体（Noto Serif SC）
+# 接近图二 kivvs 那种效果
+# --------------------------------------
+font:
+  global_font_size:
+  code_font_size:
+  font_family: '"PingFang SC", "Microsoft YaHei", sans-serif'
+  code_font_family:
+
+# 站点标题单独用衬线体
+blog_title_font:
+  font_link: 'https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&display=swap'
+  font_family: '"Noto Serif SC", serif'
+
+hr_icon:
+  enable: true
+
+# --------------------------------------
+# Search / Comments / Share —— 先关掉，以后按需再开
+# --------------------------------------
+search:
+  use:
+  placeholder:
+
+comments:
+  use:
+
+share:
+  use:
+
+lightbox:
+
+# --------------------------------------
+# Inject / CDN
+# --------------------------------------
+inject:
+  head:
+  bottom:
+
+CDN:
+  internal_provider: local
+  third_party_provider: jsdelivr
+  version: true

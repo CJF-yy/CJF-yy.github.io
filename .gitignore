@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# Hexo generated
+public/
+db.json
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
